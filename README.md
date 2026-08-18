@@ -1,5 +1,6 @@
 # amaraldev
-Olá, eu sou o Amaral 👋
+Olá, eu sou o Amaral 👋 
+
 Desenvolvedor em formação, com conhecimento em Python, Java, HTML e CSS. Estou em busca de oportunidades para aplicar e expandir minhas habilidades como desenvolvedor.
 🛠️ Tecnologias
 <p align="left">
